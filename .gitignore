@@ -1,0 +1,30 @@
+# Node Modules
+node_modules/
+
+# Build folders
+dist/
+build/
+
+# Environment
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# SQLite Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Angular cache
+.angular/
